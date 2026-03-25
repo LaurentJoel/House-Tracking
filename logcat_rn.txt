@@ -1,0 +1,45 @@
+--------- beginning of main
+03-23 11:58:22.663  9264  9361 I ReactNativeJS: Running "main
+03-23 12:00:19.169  9264  9583 E ReactNativeJS: Error: Exception in HostObject::get for prop 'NativeUnimoduleProxy': java.lang.SecurityException: Permission Denial: registerScreenCaptureObserver from pid=9264, uid=10216 requires android.permission.DETECT_SCREEN_CAPTURE, js engine: hermes
+03-23 12:00:19.333  9264  9583 I ReactNativeJS: Running "main" with {"initialProps":{"exp":{"shell":false,"manifestString":"{\"id\":\"b03b0a07-678b-4da6-9c6a-f45dd81695d2\",\"createdAt\":\"2026-03-23T11:00:14.725Z\",\"runtimeVersion\":\"exposdk:50.0.0\",\"launchAsset\":{\"key\":\"bundle\",\"contentType\":\"application\\/javascript\",\"url\":\"http:\\/\\/127.0.0.1:8081\\/node_modules%5Cexpo%5CAppEntry.bundle?platform=android&dev=true&hot=false&transform.engine=hermes&transform.bytecode=true&transform.routerRoot=app\"},\"assets\":[],\"metadata\":{},\"extra\":{\"eas\":{},\"expoClient\":{\"_internal\":{\"isDebug\":false,\"projectRoot\":\"C:\\\\Users\\\\laure\\\\Desktop\\\\HouseTracking\\\\mobile1\",\"dynamicConfigPath\":null,\"staticConfigPath\":null,\"packageJsonPath\":\"C:\\\\Users\\\\laure\\\\Desktop\\\\HouseTracking\\\\mobile1\\\\package.json\"},\"name\":\"house-tracking-mobile\",\"slug\":\"house-tracking-mobile\",\"version\":\"1.0.0\",\"sdkVersion\":\"50.0.0\",\"platforms\":[\"ios\",\"android\"],\"hostUri\":\"127.0.0.1:8081\"},\"expoGo\":{\"debuggerHost\":\"127.0.0.1:8081\",\"developer\":{\"tool\":\"expo-cli\",\"projectRoot\":\"C:\\\\Users\\\\laure\\\\Desktop\\\\HouseTracking\\\\mobile1\"},\"packagerOpts\":{\"dev\":true},\"mainModuleName\":\"node_modules\\\\expo\\\\AppEntry\",\"__flipperHack\":\"React Native packager is running\"},\"scopeKey\":\"@anonymous\\/house-tracking-mobile-8c3c74f3-490b-4754-a448-24260e5d377b\"},\"isVerified\":true,\"name\":\"My New Experience\",\"primaryColor\":\"#023C69\",\"iconUrl\":\"https:\\/\\/d3lwq5rlu14cro.cloudfront.net\\/ExponentEmptyManifest_192.png\",\"orientation\":\"default\"}"}},"rootTag":31}
+03-23 12:00:19.339  9264  9583 E ReactNativeJS: Invariant Violation: "main" has not been registered. This can happen if:
+03-23 12:00:19.339  9264  9583 E ReactNativeJS: * Metro (the local dev server) is run from the wrong folder. Check if Metro is running, stop it and restart it in the current project.
+03-23 12:00:19.339  9264  9583 E ReactNativeJS: * A module failed to load due to an error and `AppRegistry.registerComponent` wasn't called., js engine: hermes
+03-23 12:03:05.569  9264  9583 W ReactNativeJS: Cannot connect to Metro.
+03-23 12:03:05.569  9264  9583 W ReactNativeJS: 
+03-23 12:03:05.569  9264  9583 W ReactNativeJS: Try the following to fix the issue:
+03-23 12:03:05.569  9264  9583 W ReactNativeJS: - Ensure that Metro is running and available on the same network
+03-23 12:03:05.569  9264  9583 W ReactNativeJS: - Ensure that your device/emulator is connected to your machine and has USB debugging enabled - run 'adb devices' to see a list of connected devices
+03-23 12:03:05.569  9264  9583 W ReactNativeJS: - If you're on a physical device connected to the same machine, run 'adb reverse tcp:8081 tcp:8081' to forward requests from your device
+03-23 12:03:05.569  9264  9583 W ReactNativeJS: - If your device is on the same Wi-Fi network, set 'Debug server host & port for device' in 'Dev settings' to your machine's IP address and the port of the local dev server - e.g. 10.0.1.1:8081
+03-23 12:03:05.569  9264  9583 W ReactNativeJS: 
+03-23 12:03:05.569  9264  9583 W ReactNativeJS: URL: 127.0.0.1:8081
+03-23 12:03:05.569  9264  9583 W ReactNativeJS: 
+03-23 12:03:05.569  9264  9583 W ReactNativeJS: Error: null
+03-23 12:40:28.886 12204 12290 I ReactNativeJS: Bridgeless mode is enabled
+03-23 12:40:30.360 12204 12290 I ReactNativeJS: Running "main"
+03-23 12:51:52.180 12947 13030 I ReactNativeJS: Bridgeless mode is enabled
+03-23 12:51:52.731 12947 13030 I ReactNativeJS: Running "main"
+03-23 12:52:32.066 12947 13181 I ReactNativeJS: Bridgeless mode is enabled
+03-23 12:52:33.109 12947 13181 I ReactNativeJS: Running "main" with {"rootTag":31,"initialProps":{"exp":{"initialUri":"exp://192.168.50.109:8081","shell":false,"manifestString":"{\"id\":\"1b837783-f747-4ecf-927b-ccdb243a6ca8\",\"createdAt\":\"2026-03-23T11:51:49.571Z\",\"runtimeVersion\":\"exposdk:52.0.0\",\"launchAsset\":{\"key\":\"bundle\",\"contentType\":\"application\\/javascript\",\"url\":\"http:\\/\\/192.168.50.109:8081\\/node_modules\\/expo\\/AppEntry.bundle?platform=android&dev=true&hot=false&transform.engine=hermes&transform.bytecode=1&transform.routerRoot=app&unstable_transformProfile=hermes-stable\"},\"assets\":[],\"metadata\":{},\"extra\":{\"eas\":{\"projectId\":\"house-tracking\"},\"expoClient\":{\"name\":\"HouseTracking\",\"slug\":\"house-tracking\",\"version\":\"1.0.0\",\"orientation\":\"portrait\",\"icon\":\".\\/assets\\/icon.png\",\"userInterfaceStyle\":\"light\",\"newArchEnabled\":true,\"splash\":{\"backgroundColor\":\"#1a237e\"},\"assetBundlePatterns\":[\"**\\/*\"],\"ios\":{\"supportsTablet\":true,\"bundleIdentifier\":\"cm.gov.irscameroon.housetracking\"},\"android\":{\"adaptiveIcon\":{\"backgroundColor\":\"#1a237e\"},\"package\":\"cm.gov.irscameroon.housetracking\",\"permissions\":[\"ACCESS_FINE_LOCATION\",\"ACCESS_COARSE_LOCATION\",\"CAMERA\"]},\"extra\":{\"eas\":{\"projectId\":\"house-tracking\"}},\"_internal\":{\"isDebug\":false,\"projectRoot\":\"C:\\\\Users\\\\laure\\\\Desktop\\\\HouseTracking\\\\mobile1\",\"dynamicConfigPath\":null,\"staticConfigPath\":\"C:\\\\Users\\\\laure\\\\Desktop\\\\HouseTracking\\\\mobile1\\\\app.json\",\"packageJsonPath\":\"C:\\\\Users\\\\laure\\\\Desktop\\\\HouseTracking\\\\mobile1\\\\package.json\"},\"sdkVersion\":\"52.0.0\",\"platforms\":[\"ios\",\"android\"],\"hostUri\":\"192.168.50.109:8081\"},\"expoGo\":{\"debuggerHost\":\"192.168.50.109:8081\",\"developer\":{\"tool\":\"expo-cli\",\"projectRoot\":\"C:\\\\Users\\\\laure\\\\Desktop\\\\HouseTracking\\\\mobile1\"},\"packagerOpts\":{\"dev\":true},\"mainModuleName\":\"node_modules\\/expo\\/AppEntry\",\"__flipperHack\":\"React Native packager is running\"},\"scopeKey\":\"@anonymous\\/house-tracking-8c3c74f3-490b-4754-a448-24260e5d377b\"},\"isVerified\":true}"}},"fabric":true}
+03-23 12:52:35.884 12947 13030 I ReactNativeJS: Running "HomeMenu"
+03-23 12:55:16.143 12947 13181 E ReactNativeJS: The action 'NAVIGATE' with payload {"name":"Register"} was not handled by any navigator.
+03-23 12:55:16.143 12947 13181 E ReactNativeJS: 
+03-23 12:55:16.143 12947 13181 E ReactNativeJS: Do you have a screen named 'Register'?
+03-23 12:55:16.143 12947 13181 E ReactNativeJS: 
+03-23 12:55:16.143 12947 13181 E ReactNativeJS: If you're trying to navigate to a screen in a nested navigator, see https://reactnavigation.org/docs/nesting-navigators#navigating-to-a-screen-in-a-nested-navigator.
+03-23 12:55:16.143 12947 13181 E ReactNativeJS: 
+03-23 12:55:16.143 12947 13181 E ReactNativeJS: This is a development-only warning and won't be shown in production.
+03-23 12:57:38.440 12947 13181 W ReactNativeJS: Cannot connect to Metro.
+03-23 12:57:38.440 12947 13181 W ReactNativeJS: 
+03-23 12:57:38.440 12947 13181 W ReactNativeJS: Try the following to fix the issue:
+03-23 12:57:38.440 12947 13181 W ReactNativeJS: - Ensure that Metro is running and available on the same network
+03-23 12:57:38.440 12947 13181 W ReactNativeJS: - Ensure that your device/emulator is connected to your machine and has USB debugging enabled - run 'adb devices' to see a list of connected devices
+03-23 12:57:38.440 12947 13181 W ReactNativeJS: - If you're on a physical device connected to the same machine, run 'adb reverse tcp:8081 tcp:8081' to forward requests from your device
+03-23 12:57:38.440 12947 13181 W ReactNativeJS: - If your device is on the same Wi-Fi network, set 'Debug server host & port for device' in 'Dev settings' to your machine's IP address and the port of the local dev server - e.g. 10.0.1.1:8081
+03-23 12:57:38.440 12947 13181 W ReactNativeJS: 
+03-23 12:57:38.440 12947 13181 W ReactNativeJS: URL: 192.168.50.109:8081
+03-23 12:57:38.440 12947 13181 W ReactNativeJS: 
+03-23 12:57:38.440 12947 13181 W ReactNativeJS: Error: null
+03-23 13:07:17.575 13763 13838 I ReactNativeJS: Bridgeless mode is enabled
+03-23 13:07:18.983 13763 13838 I ReactNativeJS: Running "main"

@@ -1,0 +1,3 @@
+--------- beginning of main
+03-23 13:19:30.701 14505 14588 I ReactNativeJS: Bridgeless mode is enabled
+03-23 13:19:31.753 14505 14588 I ReactNativeJS: Running "main"

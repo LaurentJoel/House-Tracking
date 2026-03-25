@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "HouseTracking",
+    "slug": "house-tracking",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/dgi-logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#006B3F"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "cm.gov.irscameroon.housetracking"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#006B3F"
+      },
+      "package": "cm.gov.irscameroon.housetracking",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA"
+      ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "house-tracking"
+      }
+    }
+  }
+}
